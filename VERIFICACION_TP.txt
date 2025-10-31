@@ -1,0 +1,86 @@
+﻿========================================
+VERIFICACION DE REQUISITOS DEL TP
+Programacion 3 - UADE 2025
+========================================
+
+REQUISITO 1: Algoritmos sobre grafos (BFS, DFS)
+  [OK] BFS - Breadth First Search
+       Endpoint: GET /api/algorithms/bfs?start=X&end=Y
+       Funciona: SI
+  
+  [OK] DFS - Depth First Search  
+       Endpoint: GET /api/algorithms/dfs?start=X&end=Y
+       Funciona: SI
+
+REQUISITO 2: Dijkstra, Prim, Kruskal
+  [OK] Dijkstra
+       Endpoint: GET /api/algorithms/dijkstra?start=X&end=Y
+       Funciona: SI
+  
+  [OK] Prim (MST)
+       Endpoint: GET /api/algorithms/prim
+       Funciona: SI
+  
+  [OK] Kruskal (MST)
+       Endpoint: GET /api/algorithms/kruskal
+       Funciona: SI
+
+REQUISITO 3: Algoritmos Greedy
+  [OK] Greedy Graph Coloring
+       Endpoint: GET /api/algorithms/greedy-coloring
+       Funciona: SI
+
+REQUISITO 4: Divide y Venceras
+  [OK] QuickSort
+       Endpoint: GET /api/algorithms/quicksort
+       Funciona: SI
+  
+  [OK] MergeSort
+       Endpoint: GET /api/algorithms/mergesort
+       Funciona: SI
+
+REQUISITO 5: Programacion Dinamica
+  [OK] Dynamic Programming - All Paths
+       Endpoint: GET /api/algorithms/dynamic-programming?start=X&end=Y
+       Funciona: SI
+
+REQUISITO 6: Backtracking
+  [OK] Hamiltonian Path
+       Endpoint: GET /api/algorithms/hamiltonian-path?start=X
+       Funciona: SI
+
+REQUISITO 7: Ramificacion y Poda (Branch & Bound)
+  [OK] Branch and Bound (TSP-like)
+       Endpoint: POST /api/algorithms/branch-and-bound
+       Body: {"startRoom":"X", "roomsToVisit":["Y","Z"]}
+       Funciona: SI
+
+========================================
+RESUMEN
+========================================
+Total requisitos: 7/7 (100%)
+Total algoritmos: 11/11 (100%)
+
+DOCUMENTACION:
+  [OK] README.md - Guia rapida
+  [OK] API_DOCUMENTATION.md - Documentacion completa con ejemplos
+  [OK] Todos los endpoints documentados con entrada/salida
+
+TECNOLOGIAS:
+  [OK] Spring Boot 3.5.7
+  [OK] Neo4j (Graph Database) 
+  [OK] REST API con 34+ endpoints
+  [OK] Maven build system
+
+========================================
+CONCLUSION
+========================================
+LA APLICACION CUMPLE CON EL 100% DE LOS 
+REQUISITOS DEL TRABAJO PRACTICO
+
+Cada algoritmo esta:
+- Implementado correctamente
+- Accesible via endpoint REST
+- Documentado con ejemplos de uso
+- Probado y funcionando
+
